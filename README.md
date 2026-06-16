@@ -59,7 +59,10 @@ Nesta versão, foi adicionada a funcionalidade de utilizar a localização do us
 6. Testar a funcionalidade que solicita permissão.
 
 ## Prints do aplicativo
-
+<img width="1920" height="978" alt="image" src="https://github.com/user-attachments/assets/67b9bc7f-6646-4fcb-af44-33027caf3bcf" />
+<img width="1920" height="994" alt="image" src="https://github.com/user-attachments/assets/cc8ab8af-0f44-4b3d-bf72-1b90f1fc0c29" />
+<img width="1920" height="1021" alt="image" src="https://github.com/user-attachments/assets/655f87c6-694e-4782-a984-8cc6539d0c12" />
+<img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/10ae24da-4ce9-48c6-952e-9077d9e79241" />
 
 ## Autor 
 Eduarda Guimarães Monteiro
